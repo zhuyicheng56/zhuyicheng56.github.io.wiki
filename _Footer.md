@@ -1,0 +1,2 @@
+1. Why do websites use the .htm format, while Chinese web pages use the .html format?
+Because I want to open this website on older computers, I used the old Microsoft FrontPage 4.0 software to create it. The Chinese web pages use .html because .htm does not support Chinese.
